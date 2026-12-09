@@ -1,0 +1,36 @@
+{
+ "name": "Yummys Matching Product",
+ "short_name": "Yummys Match",
+ "description": "Game match-3 produk Almom, Almonde, dan Yummys. Cocokkan, kumpulkan bintang, selesaikan 100 level!",
+ "lang": "id",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#ffe3ee",
+ "theme_color": "#ff6f9c",
+ "categories": [
+  "games",
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
